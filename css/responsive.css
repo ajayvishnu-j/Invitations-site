@@ -1,0 +1,6 @@
+@media(max-width:900px){.profiles{grid-template-columns:1fr}.heart-div{justify-self:center}
+.timeline:before{left:20px}.ev,.ev:nth-child(even){width:100%;margin-left:0;padding:1rem 0 1rem 3rem}.ev .dot,.ev:nth-child(even) .dot{left:9px;right:auto}}
+@media(max-width:760px){.burger{display:flex}.nav{padding:.6rem 1rem}
+.nav nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--maroon);max-height:0;overflow:hidden;transition:max-height .4s}
+.nav nav.open{max-height:320px;border-bottom:3px solid var(--gold)}.nav nav a{padding:.9rem 1.5rem;border-bottom:1px solid #a855f744}
+.wa-float{font-size:.85rem;padding:.6rem .9rem}.countdown div{min-width:58px}.portrait{width:180px;height:180px}}

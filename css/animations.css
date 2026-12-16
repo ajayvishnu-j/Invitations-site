@@ -1,0 +1,10 @@
+@keyframes rollUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d3668c}50%{box-shadow:0 0 0 14px #25d36600}}
+@keyframes floaty{50%{transform:translateY(-10px)}}
+@keyframes glow{50%{text-shadow:0 0 22px #e9d5ff,0 0 6px #fff}}
+.float{animation:floaty 4s ease-in-out infinite}.invited{animation:glow 2.5s ease-in-out infinite}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s}.reveal.in{opacity:1;transform:none}
+.ev.reveal:nth-child(odd){transform:translateX(-40px)}.ev.reveal:nth-child(even){transform:translateX(40px)}.ev.reveal.in{transform:none}
+.btn:not(.ghost){background-size:200%;animation:floaty 3.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
